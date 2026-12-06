@@ -24,5 +24,5 @@ window.ART = [
   { file: "mc-001-fma.webp", code: "MC-001", title: "Into the Shadow", series: "Fullmetal Alchemist", type: "fanart", color: "color", featured: true },
   { file: "mc-002-gachiakuta.webp", code: "MC-002", title: "Overcast", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-003-chainsaw-man.webp", code: "MC-003", title: "Neon Frenzy", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
-  { file: null, title: "[Fan art 04]", type: "fanart", color: "bw" }
+  { file: "mc-004-attack-on-titan.webp", code: "MC-004", title: "Last Stand", series: "Attack on Titan", type: "fanart", color: "bw", featured: true }
 ];
