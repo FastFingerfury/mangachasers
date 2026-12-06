@@ -1,0 +1,85 @@
+(function () {
+  var root = document.body.getAttribute('data-root') || './';
+  var art = window.ART || [];
+  var src = function (f) { return root + 'assets/img/art/' + f; };
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    for (var k in attrs || {}) n.setAttribute(k, attrs[k]);
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  // Lightbox
+  var box = el('dialog', { class: 'lightbox', 'aria-label': 'Artwork' });
+  var boxImg = el('img', { alt: '' });
+  var boxCap = el('p');
+  var close = el('button', { class: 'close', 'aria-label': 'Close' }, '×');
+  close.addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  box.append(close, boxImg, boxCap);
+  document.body.appendChild(box);
+
+  function tile(piece) {
+    var fig = el('figure', { class: 'tile', 'data-color': piece.color });
+    var versions = [piece.file].concat(piece.variants || []);
+    var current = 0;
+    var media = el('div');
+    function draw() {
+      media.innerHTML = '';
+      var f = versions[current];
+      if (f) {
+        var b = el('button', { class: 'open', type: 'button', 'aria-label': 'View ' + piece.title + ' larger' });
+        var img = el('img', { src: src(f), alt: piece.title, loading: 'lazy', decoding: 'async' });
+        b.appendChild(img);
+        b.addEventListener('click', function () {
+          boxImg.src = src(f); boxImg.alt = piece.title; boxCap.textContent = piece.title;
+          box.showModal();
+        });
+        media.appendChild(b);
+      } else {
+        media.appendChild(el('div', { class: 'ph' }, versions.length > 1 ? '[Version ' + String.fromCharCode(65 + current) + ']' : '[Artwork]'));
+      }
+    }
+    draw();
+    fig.appendChild(media);
+    if (versions.length > 1) {
+      var bar = el('div', { class: 'variants', role: 'group', 'aria-label': 'Versions' });
+      versions.forEach(function (_, i) {
+        var b = el('button', { type: 'button', 'aria-pressed': i === 0 ? 'true' : 'false', 'aria-label': 'Version ' + (i + 1) }, String.fromCharCode(65 + i));
+        b.addEventListener('click', function () {
+          current = i; draw();
+          bar.querySelectorAll('button').forEach(function (x, j) { x.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
+        });
+        bar.appendChild(b);
+      });
+      fig.appendChild(bar);
+    }
+    var cap = el('figcaption');
+    cap.appendChild(el('span', null, piece.title));
+    cap.appendChild(el('span', { class: 'tag' }, piece.color === 'bw' ? 'B&W' : 'Color'));
+    fig.appendChild(cap);
+    return fig;
+  }
+
+  document.querySelectorAll('[data-gallery]').forEach(function (grid) {
+    var which = grid.getAttribute('data-gallery');
+    art.filter(function (p) {
+      if (which === 'featured') return p.featured;
+      return p.type === which;
+    }).forEach(function (p) { grid.appendChild(tile(p)); });
+  });
+
+  // Color / B&W filter on the portfolio page
+  var pills = document.querySelector('[data-filter]');
+  if (pills) {
+    pills.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var f = b.getAttribute('data-value');
+      pills.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      document.querySelectorAll('.tile').forEach(function (t) {
+        t.hidden = !(f === 'all' || t.getAttribute('data-color') === f);
+      });
+    });
+  }
+})();
