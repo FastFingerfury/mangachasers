@@ -24,5 +24,5 @@ window.ART = [
   { file: "mc-002-gachiakuta.webp", code: "MC-002", title: "Overcast", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-003-chainsaw-man.webp", code: "MC-003", title: "Neon Frenzy", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
   { file: "mc-004-attack-on-titan.webp", code: "MC-004", title: "Last Stand", series: "Attack on Titan", type: "fanart", color: "bw", featured: true },
-  { file: "mc-005a-demon-slayer.webp", code: "MC-005", title: "Calm Tide", series: "Demon Slayer", type: "fanart", color: "color", featured: true }
+  { file: "mc-005a-demon-slayer.webp", code: "MC-005", title: "Calm Tide", series: "Demon Slayer", type: "fanart", color: "color", variants: ["mc-005b-demon-slayer.webp"], featured: true }
 ];
