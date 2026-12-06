@@ -21,6 +21,10 @@
   box.append(close, boxImg, boxCap);
   document.body.appendChild(box);
 
+  // "MC-001 · Name" plus an optional "Series fan art" line
+  function label(piece) { return (piece.code ? piece.code + ' · ' : '') + piece.title; }
+  function full(piece) { return label(piece) + (piece.series ? ' (' + piece.series + ' fan art)' : ''); }
+
   function tile(piece) {
     var fig = el('figure', { class: 'tile', 'data-color': piece.color });
     var versions = [piece.file].concat(piece.variants || []);
@@ -30,11 +34,11 @@
       media.innerHTML = '';
       var f = versions[current];
       if (f) {
-        var b = el('button', { class: 'open', type: 'button', 'aria-label': 'View ' + piece.title + ' larger' });
-        var img = el('img', { src: thumb(f), alt: piece.title, loading: 'lazy', decoding: 'async' });
+        var b = el('button', { class: 'open', type: 'button', 'aria-label': 'View ' + full(piece) + ' larger' });
+        var img = el('img', { src: thumb(f), alt: full(piece), loading: 'lazy', decoding: 'async' });
         b.appendChild(img);
         b.addEventListener('click', function () {
-          boxImg.src = src(f); boxImg.alt = piece.title; boxCap.textContent = piece.title;
+          boxImg.src = src(f); boxImg.alt = full(piece); boxCap.textContent = full(piece);
           box.showModal();
         });
         media.appendChild(b);
@@ -57,7 +61,10 @@
       fig.appendChild(bar);
     }
     var cap = el('figcaption');
-    cap.appendChild(el('span', null, piece.title));
+    var name = el('span', { class: 'name' });
+    name.appendChild(el('strong', null, label(piece)));
+    if (piece.series) name.appendChild(el('small', null, piece.series + ' fan art'));
+    cap.appendChild(name);
     cap.appendChild(el('span', { class: 'tag' }, piece.color === 'bw' ? 'B&W' : 'Color'));
     fig.appendChild(cap);
     return fig;

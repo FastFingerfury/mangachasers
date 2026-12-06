@@ -48,10 +48,12 @@ p{margin:0}
 .group-title small{font-family:var(--body);font-size:14px;color:var(--muted);font-weight:400}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .grid.small{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
-.tile{position:relative;margin:0;background:var(--ph);border-radius:4px;overflow:hidden}
+.tile{position:relative;align-self:start;margin:0;background:var(--ph);border-radius:4px;overflow:hidden}
 .tile button.open{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
 .tile img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .tile figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;font-size:13px;color:var(--muted);background:#fff}
+.tile .name strong{display:block;font-weight:600;color:var(--ink)}
+.tile .name small{display:block;font-size:12px}
 .tag{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:3px;background:var(--ph);color:var(--ink)}
 .variants{position:absolute;top:8px;right:8px;display:flex;gap:4px}
 .variants button{font:inherit;font-size:12px;font-weight:700;min-width:32px;min-height:32px;border-radius:4px;border:0;background:#ffffffe0;color:var(--ink);cursor:pointer}
