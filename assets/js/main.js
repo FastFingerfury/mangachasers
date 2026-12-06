@@ -2,6 +2,7 @@
   var root = document.body.getAttribute('data-root') || './';
   var art = window.ART || [];
   var src = function (f) { return root + 'assets/img/art/' + f; };
+  var thumb = function (f) { return root + 'assets/img/art/thumb/' + f; };
 
   function el(tag, attrs, text) {
     var n = document.createElement(tag);
@@ -30,7 +31,7 @@
       var f = versions[current];
       if (f) {
         var b = el('button', { class: 'open', type: 'button', 'aria-label': 'View ' + piece.title + ' larger' });
-        var img = el('img', { src: src(f), alt: piece.title, loading: 'lazy', decoding: 'async' });
+        var img = el('img', { src: thumb(f), alt: piece.title, loading: 'lazy', decoding: 'async' });
         b.appendChild(img);
         b.addEventListener('click', function () {
           boxImg.src = src(f); boxImg.alt = piece.title; boxCap.textContent = piece.title;
