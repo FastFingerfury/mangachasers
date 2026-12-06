@@ -22,5 +22,6 @@ window.ART = [
   { file: "mc-006-chainsaw-man.webp", code: "MC-006", title: "Day Off", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
   { file: "mc-007-gachiakuta.webp", code: "MC-007", title: "Red Glare", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-008-cowboy-bebop.webp", code: "MC-008", title: "Bounty Run", series: "Cowboy Bebop", type: "fanart", color: "color", featured: true },
-  { file: "mc-009-spy-x-family.webp", code: "MC-009", title: "Crimson Waltz", series: "Spy x Family", type: "fanart", color: "color", featured: true }
+  { file: "mc-009-spy-x-family.webp", code: "MC-009", title: "Crimson Waltz", series: "Spy x Family", type: "fanart", color: "color", featured: true },
+  { file: "mc-010-spy-x-family.webp", code: "MC-010", title: "Rooftop Standoff", series: "Spy x Family", type: "fanart", color: "color", featured: true }
 ];
