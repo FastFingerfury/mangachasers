@@ -70,12 +70,27 @@
     return fig;
   }
 
+  // Alternate color and B&W pieces, spreading the smaller group evenly
+  // (e.g. color, color, B&W, color, color, color, B&W...). Keeps art.js order within each group.
+  function mix(list) {
+    var col = list.filter(function (p) { return p.color !== 'bw'; });
+    var bw = list.filter(function (p) { return p.color === 'bw'; });
+    if (!col.length || !bw.length) return list;
+    var big = col.length >= bw.length ? col : bw, small = big === col ? bw : col;
+    var n = list.length, out = [], placed = 0;
+    for (var i = 0; i < n; i++) {
+      if (placed < small.length && Math.floor((i + 1) * small.length / n + 0.5) > placed) out.push(small[placed++]);
+      else out.push(big[i - placed]);
+    }
+    return out;
+  }
+
   document.querySelectorAll('[data-gallery]').forEach(function (grid) {
     var which = grid.getAttribute('data-gallery');
-    art.filter(function (p) {
+    mix(art.filter(function (p) {
       if (which === 'featured') return p.featured;
       return p.type === which;
-    }).forEach(function (p) { grid.appendChild(tile(p)); });
+    })).forEach(function (p) { grid.appendChild(tile(p)); });
   });
 
   // Color / B&W filter on the portfolio page
