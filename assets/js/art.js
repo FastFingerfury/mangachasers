@@ -4,7 +4,8 @@
     small copy with the same name in assets/img/art/thumb/ (700px) for the grid.
   - file:     the image file name. Leave it as null to show a grey placeholder.
   - code:     catalog number (MC-001, MC-002...). Also used as the shop/price-tag code.
-              A piece with 2 versions keeps one code; the toggle shows A and B.
+              A piece with 2 versions gets two entries: MC-005A and MC-005B.
+              (Optional: variants: ["file-b.webp"] instead shows one tile with an A/B toggle.)
   - title:    the piece's own name (fan art gets an original name too).
   - series:   fan art only: the series name, shown small under the title.
   - type:     "fanart" (or "original": to show originals again, put the Originals
@@ -18,7 +19,8 @@ window.ART = [
   { file: "mc-002-gachiakuta.webp", code: "MC-002", title: "Overcast", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-003-chainsaw-man.webp", code: "MC-003", title: "Neon Frenzy", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
   { file: "mc-004-attack-on-titan.webp", code: "MC-004", title: "Last Stand", series: "Attack on Titan", type: "fanart", color: "bw", featured: true },
-  { file: "mc-005a-demon-slayer.webp", code: "MC-005", title: "Calm Tide", series: "Demon Slayer", type: "fanart", color: "color", variants: ["mc-005b-demon-slayer.webp"], featured: true },
+  { file: "mc-005a-demon-slayer.webp", code: "MC-005A", title: "Calm Tide", series: "Demon Slayer", type: "fanart", color: "color", featured: true },
+  { file: "mc-005b-demon-slayer.webp", code: "MC-005B", title: "Calm Tide (Dark)", series: "Demon Slayer", type: "fanart", color: "color", featured: true },
   { file: "mc-006-chainsaw-man.webp", code: "MC-006", title: "Day Off", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
   { file: "mc-007-gachiakuta.webp", code: "MC-007", title: "Red Glare", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-008-cowboy-bebop.webp", code: "MC-008", title: "Bounty Run", series: "Cowboy Bebop", type: "fanart", color: "color", featured: true },
