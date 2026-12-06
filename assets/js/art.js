@@ -24,5 +24,6 @@ window.ART = [
   { file: "mc-008-cowboy-bebop.webp", code: "MC-008", title: "Bounty Run", series: "Cowboy Bebop", type: "fanart", color: "color", featured: true },
   { file: "mc-009-spy-x-family.webp", code: "MC-009", title: "Crimson Waltz", series: "Spy x Family", type: "fanart", color: "color", featured: true },
   { file: "mc-010-spy-x-family.webp", code: "MC-010", title: "Rooftop Standoff", series: "Spy x Family", type: "fanart", color: "color", featured: true },
-  { file: "mc-011-dandadan.webp", code: "MC-011", title: "Moonfall", series: "Dandadan", type: "fanart", color: "color", featured: true }
+  { file: "mc-011-dandadan.webp", code: "MC-011", title: "Moonfall", series: "Dandadan", type: "fanart", color: "color", featured: true },
+  { file: "mc-012-zelda.webp", code: "MC-012", title: "Torchbearer", series: "The Legend of Zelda", type: "fanart", color: "color", featured: true }
 ];
