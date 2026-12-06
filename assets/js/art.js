@@ -7,19 +7,13 @@
               A piece with 2 versions keeps one code; the toggle shows A and B.
   - title:    the piece's own name (fan art gets an original name too).
   - series:   fan art only: the series name, shown small under the title.
-  - type:     "original" or "fanart" (originals are shown first; cons want 50%+ originals).
+  - type:     "fanart" (or "original": to show originals again, put the Originals
+              heading + <div class="grid" data-gallery="original"> back in portfolio/index.html).
   - color:    "color" or "bw" (black and white).
   - variants: optional list of extra versions of the same piece, e.g. ["piece-b.jpg"].
   - featured: true shows it on the home page.
 */
 window.ART = [
-  { file: null, title: "[Original 01]", type: "original", color: "color", featured: true },
-  { file: null, title: "[Original 03]", type: "original", color: "bw", featured: true },
-  { file: null, title: "[Original 04]", type: "original", color: "bw", featured: true },
-  { file: null, title: "[Original 05]", type: "original", color: "color", featured: true },
-  { file: null, title: "[Original 06]", type: "original", color: "bw", featured: true },
-  { file: null, title: "[Original 07]", type: "original", color: "color" },
-  { file: null, title: "[Original 08]", type: "original", color: "bw" },
   { file: "mc-001-fma.webp", code: "MC-001", title: "Into the Shadow", series: "Fullmetal Alchemist", type: "fanart", color: "color", featured: true },
   { file: "mc-002-gachiakuta.webp", code: "MC-002", title: "Overcast", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-003-chainsaw-man.webp", code: "MC-003", title: "Neon Frenzy", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
