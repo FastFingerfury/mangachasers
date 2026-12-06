@@ -1,6 +1,7 @@
 /*
   YOUR ARTWORK LIST: edit this file to add, remove or reorder pieces.
-  - Put image files in assets/img/art/ (JPG or WebP, about 1600px on the long side).
+  - Put image files in assets/img/art/ (WebP, 1800px on the long side) plus a
+    small copy with the same name in assets/img/art/thumb/ (700px) for the grid.
   - file:     the image file name. Leave it as null to show a grey placeholder.
   - title:    the name shown under the piece.
   - type:     "original" or "fanart" (originals are shown first; cons want 50%+ originals).
@@ -17,7 +18,7 @@ window.ART = [
   { file: null, title: "[Original 06]", type: "original", color: "bw", featured: true },
   { file: null, title: "[Original 07]", type: "original", color: "color" },
   { file: null, title: "[Original 08]", type: "original", color: "bw" },
-  { file: null, title: "[Fan art 01]", type: "fanart", color: "color" },
+  { file: "fma-edward-alphonse.webp", title: "Edward & Alphonse (Fullmetal Alchemist)", type: "fanart", color: "color", featured: true },
   { file: null, title: "[Fan art 02]", type: "fanart", color: "bw" },
   { file: null, title: "[Fan art 03]", type: "fanart", color: "color" },
   { file: null, title: "[Fan art 04]", type: "fanart", color: "bw" }
