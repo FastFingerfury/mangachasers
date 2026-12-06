@@ -14,7 +14,6 @@
 */
 window.ART = [
   { file: null, title: "[Original 01]", type: "original", color: "color", featured: true },
-  { file: null, title: "[Color piece, 2 versions]", type: "original", color: "color", variants: [null], featured: true },
   { file: null, title: "[Original 03]", type: "original", color: "bw", featured: true },
   { file: null, title: "[Original 04]", type: "original", color: "bw", featured: true },
   { file: null, title: "[Original 05]", type: "original", color: "color", featured: true },
@@ -24,5 +23,6 @@ window.ART = [
   { file: "mc-001-fma.webp", code: "MC-001", title: "Into the Shadow", series: "Fullmetal Alchemist", type: "fanart", color: "color", featured: true },
   { file: "mc-002-gachiakuta.webp", code: "MC-002", title: "Overcast", series: "Gachiakuta", type: "fanart", color: "bw", featured: true },
   { file: "mc-003-chainsaw-man.webp", code: "MC-003", title: "Neon Frenzy", series: "Chainsaw Man", type: "fanart", color: "color", featured: true },
-  { file: "mc-004-attack-on-titan.webp", code: "MC-004", title: "Last Stand", series: "Attack on Titan", type: "fanart", color: "bw", featured: true }
+  { file: "mc-004-attack-on-titan.webp", code: "MC-004", title: "Last Stand", series: "Attack on Titan", type: "fanart", color: "bw", featured: true },
+  { file: "mc-005a-demon-slayer.webp", code: "MC-005", title: "Calm Tide", series: "Demon Slayer", type: "fanart", color: "color", featured: true }
 ];
