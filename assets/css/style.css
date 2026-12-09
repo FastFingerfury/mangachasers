@@ -96,3 +96,12 @@ dialog.lightbox .close{position:fixed;top:14px;right:14px;width:44px;height:44px
   .hero::before{inset:0}
   .section{padding:40px 0}
 }
+/* online prints */
+.prints{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px}
+.print{margin:0}
+.print img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--ph)}
+.print figcaption{display:flex;flex-direction:column;gap:2px;padding:10px 2px}
+.print .t{font-weight:600}
+.print .s{font-size:13px;color:var(--muted)}
+.print .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.print .btn{padding:8px 14px;font-size:14px}
