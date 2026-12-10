@@ -115,3 +115,15 @@ dialog.lightbox .close{position:fixed;top:14px;right:14px;width:44px;height:44px
 .soon.wide .soon-t{font-size:44px}
 .soon-jp{color:var(--red);font-weight:700;font-size:14px;background:#fff;align-self:flex-start;padding:0 4px}
 .merch .muted{color:var(--muted)}
+.soon.photo{background:#fff}
+.soon-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.soon.photo .soon-k,.soon.photo .soon-t,.soon.photo .soon-jp{position:relative}
+.soon.photo::before{display:none}
+.soon.photo .soon-k{display:none}
+.soon.photo .soon-v{position:absolute;top:14px;left:10px;display:flex;flex-direction:row-reverse;gap:2px;z-index:1}
+.soon.photo .soon-t,.soon.photo .soon-jp{position:static;background:none;padding:0;writing-mode:vertical-rl}
+.soon.photo .soon-t{font-size:13px;line-height:1;letter-spacing:-.3em;word-spacing:-.6em;text-orientation:upright;text-transform:uppercase}
+.soon.photo .soon-jp{font-size:12px;letter-spacing:0;text-orientation:upright}
+.soon-mark{position:absolute;top:12px;left:12px;width:30px;height:30px;z-index:1}
+.soon-cap{color:#b80000;font-weight:600}
+.soon.plain::before{display:none}
