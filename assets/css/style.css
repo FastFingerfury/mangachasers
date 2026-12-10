@@ -105,3 +105,13 @@ dialog.lightbox .close{position:fixed;top:14px;right:14px;width:44px;height:44px
 .print .s{font-size:13px;color:var(--muted)}
 .print .row{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
 .print .btn{padding:8px 14px;font-size:14px}
+/* coming soon tiles */
+.soon{position:relative;overflow:hidden;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:16px;border:1px solid var(--line);background:#fff radial-gradient(circle,rgba(26,26,26,.13) 1.2px,transparent 1.4px) 0 0/9px 9px}
+.soon.wide{aspect-ratio:16/5}
+.soon::before{content:"";position:absolute;top:0;left:0;width:6px;height:100%;background:var(--red)}
+.soon-logo{position:absolute;top:14px;right:14px;width:64px;height:auto;opacity:.9}
+.soon-k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:#fff;align-self:flex-start;padding:0 4px}
+.soon-t{font-family:var(--head);font-size:28px;line-height:1.05;background:#fff;align-self:flex-start;padding:0 4px}
+.soon.wide .soon-t{font-size:44px}
+.soon-jp{color:var(--red);font-weight:700;font-size:14px;background:#fff;align-self:flex-start;padding:0 4px}
+.merch .muted{color:var(--muted)}
