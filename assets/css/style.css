@@ -92,7 +92,7 @@ dialog.lightbox .close{position:fixed;top:14px;right:14px;width:44px;height:44px
 
 @media (max-width:600px){
   .site-header{justify-content:center}
-  .nav{justify-content:center}
+  .nav{justify-content:center;gap:6px 14px}
   .hero::before{inset:0}
   .section{padding:40px 0}
 }
@@ -127,3 +127,18 @@ dialog.lightbox .close{position:fixed;top:14px;right:14px;width:44px;height:44px
 .soon-mark{position:absolute;top:12px;left:12px;width:30px;height:30px;z-index:1}
 .soon-cap{color:#b80000;font-weight:600}
 .soon.plain::before{display:none}
+/* contact */
+.contact{display:grid;gap:32px;padding-bottom:56px;max-width:var(--max)}
+.contact>*{max-width:560px;width:100%}
+.contact h2{font-size:22px;margin-top:28px}.contact h2:first-child{margin-top:0}
+.form{display:grid;gap:16px}
+.form[hidden],.form-status:empty{display:none}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input,.form textarea{font:inherit;font-size:16px;font-weight:400;width:100%;padding:12px;border:1px solid #8a8a8a;border-radius:var(--radius);color:var(--ink);background:#fff}
+.form textarea{resize:vertical}
+.form .btn{justify-self:start;font-family:inherit;min-height:44px}
+.form .btn:disabled{opacity:.6;cursor:default}
+.form .trap{position:absolute;left:-9999px}
+.form-status{font-weight:600}
+.email-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:10px;font-size:18px}
+.email-row .btn{font-family:inherit;min-height:44px;padding:8px 14px}
