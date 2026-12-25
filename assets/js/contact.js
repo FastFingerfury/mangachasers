@@ -1,5 +1,5 @@
 (function () {
-  var ENDPOINT = 'https://contact.mangachasers.com/';
+  var ENDPOINT = 'https://mangachasers-contact.mangachaser.workers.dev/';
   var EMAIL = 'hello@mangachasers.com';
   var form = document.getElementById('contact-form');
   var status = document.getElementById('form-status');
